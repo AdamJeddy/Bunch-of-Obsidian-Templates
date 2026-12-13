@@ -2,6 +2,8 @@
 
 A collection of Markdown templates for [Obsidian](https://obsidian.md): planning, journaling, studying, reading, and organizing everyday life. Pick the templates you need and adapt them to your vault.
 
+[Browse the live Obsidian template catalog](https://bruh.ae/projects/obsidian-templates) for template previews, completed workflow examples, and a ZIP download.
+
 **No community plugins are required.** Automatic date, time, and title insertion uses Obsidian's built-in template variables. Plain Markdown sections, tables, links, and checklists work without an insertion plugin.
 
 ## Quick start
